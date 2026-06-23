@@ -1,0 +1,48 @@
+body {
+    text-align: center;
+    font-family: Comic Sans MS;
+    background: linear-gradient(to bottom, #aee6ff, #ffffff);
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #ff6600;
+    font-size: 50px;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 25px;
+    border-radius: 20px;
+    border: none;
+    background-color: #ff9900;
+    color: white;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+#webcam-container {
+    margin-top: 20px;
+}
+
+canvas {
+    border-radius: 20px;
+    border: 8px solid #ffcc00;
+}
+
+#result {
+    margin-top: 20px;
+    font-size: 35px;
+    font-weight: bold;
+    color: #333;
+    background-color: white;
+    display: inline-block;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
